@@ -45,7 +45,7 @@ function AppContent() {
         <Route path="/" element={<Homepage/>} />
         <Route path="/Trending" element={<Trending />} />
         <Route path="/Contact" element={<Contact />} />
-        <Route path="/Aboutus" element={<AboutUs />} />
+        <Route path="/AboutUs" element={<AboutUs />} />
         <Route path="/LoginForm" element={<LoginForm />} />
         <Route path="/SignUpForm" element={<SignUpForm/>} />
         <Route path="/BlogPage" element={<BlogPage />} />
